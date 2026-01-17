@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ndithini_development-community/static/css/main.cf890fdb.css",
+    "main.js": "/ndithini_development-community/static/js/main.746006ed.js",
+    "index.html": "/ndithini_development-community/index.html",
+    "main.cf890fdb.css.map": "/ndithini_development-community/static/css/main.cf890fdb.css.map",
+    "main.746006ed.js.map": "/ndithini_development-community/static/js/main.746006ed.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cf890fdb.css",
+    "static/js/main.746006ed.js"
+  ]
+}
